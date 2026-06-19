@@ -1,0 +1,942 @@
+{
+  "pat-0001": [
+    {
+      "name": "Atorvastatin 20 mg",
+      "rxnorm": "RX-0002",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-19",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Tramadol 50 mg",
+      "rxnorm": "RX-1010",
+      "controlled": true,
+      "dea_schedule": "IV",
+      "last_filled": "2026-04-26",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0002": [
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-09",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0003": [
+    {
+      "name": "Gabapentin 300 mg",
+      "rxnorm": "RX-0013",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-19",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-006"
+    },
+    {
+      "name": "Pantoprazole 40 mg",
+      "rxnorm": "RX-0015",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-03",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-006"
+    }
+  ],
+  "pat-0004": [
+    {
+      "name": "Atorvastatin 20 mg",
+      "rxnorm": "RX-0002",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-15",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0005": [
+    {
+      "name": "Losartan 50 mg",
+      "rxnorm": "RX-0009",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-18",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Metformin 500 mg",
+      "rxnorm": "RX-0003",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-07",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Adderall 20 mg",
+      "rxnorm": "RX-1003",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-04-05",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0006": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-02-26",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-002"
+    },
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-02-27",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-002"
+    },
+    {
+      "name": "Fentanyl patch 25 mcg",
+      "rxnorm": "RX-1005",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-05-18",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0007": [
+    {
+      "name": "Insulin glargine",
+      "rxnorm": "RX-0019",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-06",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Albuterol HFA inhaler",
+      "rxnorm": "RX-0007",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-23",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-18",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Methylphenidate 10 mg",
+      "rxnorm": "RX-1004",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-05-06",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0008": [
+    {
+      "name": "Insulin glargine",
+      "rxnorm": "RX-0019",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-01",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0009": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-23",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0010": [
+    {
+      "name": "Pantoprazole 40 mg",
+      "rxnorm": "RX-0015",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-02",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-002"
+    },
+    {
+      "name": "Oxycodone 5 mg",
+      "rxnorm": "RX-1001",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-03-11",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0011": [],
+  "pat-0012": [
+    {
+      "name": "Insulin glargine",
+      "rxnorm": "RX-0019",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-02",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Warfarin 5 mg",
+      "rxnorm": "RX-0020",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-15",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0013": [
+    {
+      "name": "Omeprazole 20 mg",
+      "rxnorm": "RX-0006",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-01",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-04",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0014": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-28",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0015": [
+    {
+      "name": "Amoxicillin 500 mg",
+      "rxnorm": "RX-0011",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-07",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0016": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-06",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0017": [
+    {
+      "name": "Fentanyl patch 25 mcg",
+      "rxnorm": "RX-1005",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-04-16",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0018": [
+    {
+      "name": "Gabapentin 300 mg",
+      "rxnorm": "RX-0013",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-19",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Metoprolol 25 mg",
+      "rxnorm": "RX-0017",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-05",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Lisinopril 10 mg",
+      "rxnorm": "RX-0001",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-03",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0019": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-21",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0020": [
+    {
+      "name": "Amlodipine 5 mg",
+      "rxnorm": "RX-0005",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-01",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0021": [],
+  "pat-0022": [
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-26",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Omeprazole 20 mg",
+      "rxnorm": "RX-0006",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-05",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0023": [
+    {
+      "name": "Levothyroxine 50 mcg",
+      "rxnorm": "RX-0004",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-12",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0024": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-23",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0025": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-09",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-03",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0026": [
+    {
+      "name": "Amlodipine 5 mg",
+      "rxnorm": "RX-0005",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-22",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0027": [
+    {
+      "name": "Metoprolol 25 mg",
+      "rxnorm": "RX-0017",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-27",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0028": [
+    {
+      "name": "Insulin glargine",
+      "rxnorm": "RX-0019",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-26",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Warfarin 5 mg",
+      "rxnorm": "RX-0020",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-31",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0029": [
+    {
+      "name": "Amoxicillin 500 mg",
+      "rxnorm": "RX-0011",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-19",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0030": [
+    {
+      "name": "Amoxicillin 500 mg",
+      "rxnorm": "RX-0011",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-02-27",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0031": [
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-05",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0032": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-09",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0033": [
+    {
+      "name": "Amlodipine 5 mg",
+      "rxnorm": "RX-0005",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-15",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-01",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Atorvastatin 20 mg",
+      "rxnorm": "RX-0002",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-21",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Tramadol 50 mg",
+      "rxnorm": "RX-1010",
+      "controlled": true,
+      "dea_schedule": "IV",
+      "last_filled": "2026-05-26",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0034": [
+    {
+      "name": "Amlodipine 5 mg",
+      "rxnorm": "RX-0005",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-14",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-003"
+    },
+    {
+      "name": "Fentanyl patch 25 mcg",
+      "rxnorm": "RX-1005",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-02-28",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0035": [
+    {
+      "name": "Amoxicillin 500 mg",
+      "rxnorm": "RX-0011",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-17",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Prednisone 10 mg",
+      "rxnorm": "RX-0018",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-19",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0036": [
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-16",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-006"
+    },
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-15",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-006"
+    }
+  ],
+  "pat-0037": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-22",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0038": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-09",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-005"
+    },
+    {
+      "name": "Hydrochlorothiazide 25 mg",
+      "rxnorm": "RX-0012",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-21",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-005"
+    }
+  ],
+  "pat-0039": [
+    {
+      "name": "Omeprazole 20 mg",
+      "rxnorm": "RX-0006",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-10",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Hydrocodone-acetaminophen 5-325 mg",
+      "rxnorm": "RX-1002",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-03-09",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0040": [
+    {
+      "name": "Insulin glargine",
+      "rxnorm": "RX-0019",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-07",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Clonazepam 0.5 mg",
+      "rxnorm": "RX-1008",
+      "controlled": true,
+      "dea_schedule": "IV",
+      "last_filled": "2026-03-30",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0041": [
+    {
+      "name": "Pantoprazole 40 mg",
+      "rxnorm": "RX-0015",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-07",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-01",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0042": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-19",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-002"
+    },
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-08",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-002"
+    },
+    {
+      "name": "Losartan 50 mg",
+      "rxnorm": "RX-0009",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-14",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-002"
+    }
+  ],
+  "pat-0043": [
+    {
+      "name": "Hydrochlorothiazide 25 mg",
+      "rxnorm": "RX-0012",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-02-27",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0044": [],
+  "pat-0045": [
+    {
+      "name": "Lisinopril 10 mg",
+      "rxnorm": "RX-0001",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-01",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0046": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-12",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-003"
+    },
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-07",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-003"
+    },
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-09",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0047": [
+    {
+      "name": "Amlodipine 5 mg",
+      "rxnorm": "RX-0005",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-06",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-004"
+    },
+    {
+      "name": "Levothyroxine 50 mcg",
+      "rxnorm": "RX-0004",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-18",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-004"
+    }
+  ],
+  "pat-0048": [],
+  "pat-0049": [],
+  "pat-0050": [
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-19",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-001"
+    },
+    {
+      "name": "Adderall 20 mg",
+      "rxnorm": "RX-1003",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-03-21",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-001"
+    }
+  ],
+  "pat-0051": [
+    {
+      "name": "Omeprazole 20 mg",
+      "rxnorm": "RX-0006",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-20",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-006"
+    },
+    {
+      "name": "Losartan 50 mg",
+      "rxnorm": "RX-0009",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-13",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-006"
+    },
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-18",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-006"
+    }
+  ],
+  "pat-0052": [
+    {
+      "name": "Sertraline 50 mg",
+      "rxnorm": "RX-0008",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-17",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-006"
+    },
+    {
+      "name": "Gabapentin 300 mg",
+      "rxnorm": "RX-0013",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-16",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-006"
+    }
+  ],
+  "pat-0053": [],
+  "pat-0054": [
+    {
+      "name": "Losartan 50 mg",
+      "rxnorm": "RX-0009",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-03-07",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0055": [],
+  "pat-0056": [],
+  "pat-0057": [
+    {
+      "name": "Warfarin 5 mg",
+      "rxnorm": "RX-0020",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-19",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0058": [
+    {
+      "name": "Montelukast 10 mg",
+      "rxnorm": "RX-0010",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-19",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-13",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Levothyroxine 50 mcg",
+      "rxnorm": "RX-0004",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-27",
+      "refills_remaining": 3,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Oxycodone 5 mg",
+      "rxnorm": "RX-1001",
+      "controlled": true,
+      "dea_schedule": "II",
+      "last_filled": "2026-05-10",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-010"
+    }
+  ],
+  "pat-0059": [
+    {
+      "name": "Prednisone 10 mg",
+      "rxnorm": "RX-0018",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-05-08",
+      "refills_remaining": 2,
+      "prescriber_id": "prov-003"
+    }
+  ],
+  "pat-0060": [
+    {
+      "name": "Fluticasone nasal spray",
+      "rxnorm": "RX-0016",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-04-22",
+      "refills_remaining": 0,
+      "prescriber_id": "prov-010"
+    },
+    {
+      "name": "Escitalopram 10 mg",
+      "rxnorm": "RX-0014",
+      "controlled": false,
+      "dea_schedule": null,
+      "last_filled": "2026-02-28",
+      "refills_remaining": 1,
+      "prescriber_id": "prov-010"
+    }
+  ]
+}

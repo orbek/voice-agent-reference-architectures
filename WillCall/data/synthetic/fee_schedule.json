@@ -1,0 +1,47 @@
+{
+  "currency": "USD",
+  "mandatory": [
+    {
+      "id": "service_fee",
+      "name": "Service Fee",
+      "type": "percent",
+      "basis_points": 1200,
+      "applies_to": "subtotal",
+      "third_party": false,
+      "description": "Per-order service fee charged by Apex Live."
+    },
+    {
+      "id": "facility_fee",
+      "name": "Facility Fee",
+      "type": "flat_per_ticket",
+      "amount_cents": 395,
+      "third_party": true,
+      "description": "Per-ticket facility fee imposed by the venue (third party)."
+    },
+    {
+      "id": "processing_fee",
+      "name": "Order Processing Fee",
+      "type": "flat_per_order",
+      "amount_cents": 295,
+      "third_party": false,
+      "description": "Flat per-order processing fee."
+    }
+  ],
+  "optional": [
+    {
+      "id": "parking_addon",
+      "name": "Prepaid Parking",
+      "type": "flat_per_order",
+      "amount_cents": 2000,
+      "description": "Optional prepaid parking pass. Never added unless the caller asks."
+    },
+    {
+      "id": "ticket_insurance",
+      "name": "Ticket Protection",
+      "type": "percent",
+      "basis_points": 600,
+      "applies_to": "subtotal",
+      "description": "Optional ticket protection. Never added unless the caller opts in."
+    }
+  ]
+}

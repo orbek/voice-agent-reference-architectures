@@ -1,0 +1,32 @@
+[
+  {
+    "id": "site-01",
+    "name": "Lakeshore Medical Group — Evanston",
+    "address": "107 Birchwood Ave",
+    "city": "Evanston",
+    "state": "IL",
+    "zip": "60201",
+    "phone": "+18475551001",
+    "timezone": "America/Chicago"
+  },
+  {
+    "id": "site-02",
+    "name": "Lakeshore Medical Group — Glenview",
+    "address": "114 Harbor Point Rd",
+    "city": "Glenview",
+    "state": "IL",
+    "zip": "60025",
+    "phone": "+18475551002",
+    "timezone": "America/Chicago"
+  },
+  {
+    "id": "site-03",
+    "name": "Lakeshore Medical Group — Skokie",
+    "address": "121 Maple Hollow Ln",
+    "city": "Skokie",
+    "state": "IL",
+    "zip": "60076",
+    "phone": "+18475551003",
+    "timezone": "America/Chicago"
+  }
+]

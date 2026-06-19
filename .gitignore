@@ -1,0 +1,17 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python (see each project's own .gitignore for the full set)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets — never commit. These projects use synthetic data and test keys only.
+.env
+*.local.env
+secrets.*

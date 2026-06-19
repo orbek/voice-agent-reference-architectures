@@ -1,0 +1,153 @@
+[
+  {
+    "id": "evt_001",
+    "name": "Harbor City FC vs Rivertown United",
+    "venue_id": "ven_harbor",
+    "venue_name": "Harbor City Arena",
+    "starts_at": "2026-06-15T17:00:00+00:00",
+    "doors_at": "2026-06-15T15:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500,
+      "vip": 18500
+    },
+    "refund_policy": "sports_no_refund",
+    "purchase_limit": 6,
+    "on_sale": true,
+    "tags": [
+      "sports",
+      "subscription"
+    ]
+  },
+  {
+    "id": "evt_002",
+    "name": "Harbor City FC vs Capital United",
+    "venue_id": "ven_harbor",
+    "venue_name": "Harbor City Arena",
+    "starts_at": "2026-06-29T12:00:00+00:00",
+    "doors_at": "2026-06-29T10:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500,
+      "vip": 18500
+    },
+    "refund_policy": "sports_no_refund",
+    "purchase_limit": 6,
+    "on_sale": true,
+    "tags": [
+      "sports",
+      "subscription"
+    ]
+  },
+  {
+    "id": "evt_003",
+    "name": "Harbor City FC vs Lakeside Athletic",
+    "venue_id": "ven_harbor",
+    "venue_name": "Harbor City Arena",
+    "starts_at": "2026-07-13T12:00:00+00:00",
+    "doors_at": "2026-07-13T10:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500,
+      "vip": 18500
+    },
+    "refund_policy": "sports_no_refund",
+    "purchase_limit": 6,
+    "on_sale": true,
+    "tags": [
+      "sports",
+      "subscription"
+    ]
+  },
+  {
+    "id": "evt_004",
+    "name": "The Midnight Echo \u2014 Live",
+    "venue_id": "ven_amphitheater",
+    "venue_name": "Lakeside Amphitheater",
+    "starts_at": "2026-06-22T17:00:00+00:00",
+    "doors_at": "2026-06-22T15:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "value": 4500
+    },
+    "refund_policy": "concert_exchange_only",
+    "purchase_limit": 8,
+    "on_sale": true,
+    "tags": [
+      "concert"
+    ]
+  },
+  {
+    "id": "evt_005",
+    "name": "Symphony Under the Stars",
+    "venue_id": "ven_amphitheater",
+    "venue_name": "Lakeside Amphitheater",
+    "starts_at": "2026-07-06T14:00:00+00:00",
+    "doors_at": "2026-07-06T12:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "value": 4500
+    },
+    "refund_policy": "concert_exchange_only",
+    "purchase_limit": 8,
+    "on_sale": true,
+    "tags": [
+      "concert"
+    ]
+  },
+  {
+    "id": "evt_006",
+    "name": "Rivertown Jazz Collective",
+    "venue_id": "ven_grandstand",
+    "venue_name": "Grandstand Pavilion",
+    "starts_at": "2026-06-11T13:00:00+00:00",
+    "doors_at": "2026-06-11T11:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500,
+      "value": 4500
+    },
+    "refund_policy": "flex_14day",
+    "purchase_limit": 8,
+    "on_sale": true,
+    "tags": [
+      "concert"
+    ]
+  },
+  {
+    "id": "evt_007",
+    "name": "A Winter's Tale (Theater)",
+    "venue_id": "ven_civic",
+    "venue_name": "Civic Center Theater",
+    "starts_at": "2026-06-19T13:00:00+00:00",
+    "doors_at": "2026-06-19T11:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500
+    },
+    "refund_policy": "flex_14day",
+    "purchase_limit": 10,
+    "on_sale": true,
+    "tags": [
+      "theater"
+    ]
+  },
+  {
+    "id": "evt_008",
+    "name": "Capital City Comedy Festival",
+    "venue_id": "ven_civic",
+    "venue_name": "Civic Center Theater",
+    "starts_at": "2026-06-26T13:00:00+00:00",
+    "doors_at": "2026-06-26T11:00:00+00:00",
+    "tiers": {
+      "premium": 12500,
+      "standard": 7500
+    },
+    "refund_policy": "no_refund_exchange_48h",
+    "purchase_limit": 10,
+    "on_sale": true,
+    "tags": [
+      "comedy"
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="940" height="520" fill="#ffffff"/>
+  <text x="24" y="34" font-size="20" font-weight="bold" fill="#0b3d62">PHI data flow &amp; the five-BAA map (ADR-0008)</text>
+  <text x="24" y="54" font-size="12" fill="#555">Every hop that touches PHI maps to a BAA-covered, in-scope endpoint. Each box names the BAA covering it.</text>
+
+  <!-- Flow boxes -->
+  <g font-size="12">
+    <!-- 1 SIP -->
+    <rect x="24" y="92" width="160" height="74" rx="8" fill="#fde7e9" stroke="#c5221f"/>
+    <text x="104" y="116" font-size="13" text-anchor="middle" font-weight="bold" fill="#a50e0e">1 · Telephony</text>
+    <text x="104" y="134" text-anchor="middle" fill="#555">SIP trunk (audio)</text>
+    <text x="104" y="152" text-anchor="middle" fill="#a50e0e">BAA: carrier</text>
+
+    <!-- 2 STT -->
+    <rect x="214" y="92" width="160" height="74" rx="8" fill="#fde7e9" stroke="#c5221f"/>
+    <text x="294" y="116" font-size="13" text-anchor="middle" font-weight="bold" fill="#a50e0e">2 · STT</text>
+    <text x="294" y="134" text-anchor="middle" fill="#555">audio → text</text>
+    <text x="294" y="152" text-anchor="middle" fill="#a50e0e">BAA: STT vendor · ZDR</text>
+
+    <!-- 3 LLM -->
+    <rect x="404" y="92" width="160" height="74" rx="8" fill="#fde7e9" stroke="#c5221f"/>
+    <text x="484" y="116" font-size="13" text-anchor="middle" font-weight="bold" fill="#a50e0e">3 · LLM</text>
+    <text x="484" y="134" text-anchor="middle" fill="#555">reasoning / tools</text>
+    <text x="484" y="152" text-anchor="middle" fill="#a50e0e">BAA: LLM vendor · ZDR</text>
+
+    <!-- 4 TTS -->
+    <rect x="594" y="92" width="160" height="74" rx="8" fill="#fde7e9" stroke="#c5221f"/>
+    <text x="674" y="116" font-size="13" text-anchor="middle" font-weight="bold" fill="#a50e0e">4 · TTS</text>
+    <text x="674" y="134" text-anchor="middle" fill="#555">text → audio</text>
+    <text x="674" y="152" text-anchor="middle" fill="#a50e0e">BAA: TTS vendor</text>
+
+    <!-- 5 Platform -->
+    <rect x="784" y="92" width="132" height="74" rx="8" fill="#fff4d6" stroke="#e69500"/>
+    <text x="850" y="116" font-size="13" text-anchor="middle" font-weight="bold" fill="#8a5a00">5 · Platform</text>
+    <text x="850" y="134" text-anchor="middle" fill="#555">LiveKit (owned)</text>
+    <text x="850" y="152" text-anchor="middle" fill="#8a5a00">self-hosted, no 5th BAA</text>
+  </g>
+
+  <!-- arrows across -->
+  <g stroke="#c5221f" stroke-width="2">
+    <line x1="184" y1="129" x2="214" y2="129" marker-end="url(#a)"/>
+    <line x1="374" y1="129" x2="404" y2="129" marker-end="url(#a)"/>
+    <line x1="564" y1="129" x2="594" y2="129" marker-end="url(#a)"/>
+    <line x1="754" y1="129" x2="784" y2="129" marker-end="url(#a)"/>
+  </g>
+
+  <!-- EHR -->
+  <rect x="404" y="206" width="160" height="64" rx="8" fill="#e6f4ea" stroke="#137333"/>
+  <text x="484" y="232" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b5a2a">FHIR / EHR</text>
+  <text x="484" y="250" font-size="11" text-anchor="middle" fill="#555">read/write · BAA</text>
+  <line x1="484" y1="166" x2="484" y2="206" stroke="#137333" stroke-width="2" marker-end="url(#ag)"/>
+
+  <!-- post-call redaction + storage -->
+  <rect x="220" y="316" width="500" height="150" rx="10" fill="#f3e8fd" stroke="#7b1fa2"/>
+  <text x="240" y="340" font-size="14" font-weight="bold" fill="#4a148c">Post-call (heavy work, async)</text>
+  <text x="240" y="364" font-size="12" fill="#555">summarize → FHIR write-back →</text>
+  <text x="240" y="384" font-size="12" font-weight="bold" fill="#4a148c">REDACT PHI before storage</text>
+  <text x="240" y="404" font-size="12" fill="#555">→ notify (PHI-free) → anomaly flags</text>
+  <rect x="240" y="416" width="220" height="40" rx="6" fill="#fff" stroke="#7b1fa2"/>
+  <text x="350" y="440" font-size="11" text-anchor="middle" fill="#4a148c">redacted transcript store · KMS</text>
+  <rect x="480" y="416" width="220" height="40" rx="6" fill="#fff" stroke="#7b1fa2"/>
+  <text x="590" y="440" font-size="11" text-anchor="middle" fill="#4a148c">audit log · PHI-free · ~7yr</text>
+  <line x1="484" y1="270" x2="484" y2="316" stroke="#7b1fa2" stroke-width="2" marker-end="url(#ap)"/>
+
+  <!-- legend -->
+  <rect x="24" y="316" width="170" height="150" rx="8" fill="#fafafa" stroke="#bbb"/>
+  <text x="34" y="338" font-size="12" font-weight="bold" fill="#333">Legend</text>
+  <rect x="34" y="348" width="16" height="12" fill="#fde7e9" stroke="#c5221f"/>
+  <text x="58" y="358" font-size="11" fill="#555">PHI hop · needs BAA</text>
+  <rect x="34" y="368" width="16" height="12" fill="#fff4d6" stroke="#e69500"/>
+  <text x="58" y="378" font-size="11" fill="#555">owned platform</text>
+  <rect x="34" y="388" width="16" height="12" fill="#e6f4ea" stroke="#137333"/>
+  <text x="58" y="398" font-size="11" fill="#555">EHR (synthetic)</text>
+  <rect x="34" y="408" width="16" height="12" fill="#f3e8fd" stroke="#7b1fa2"/>
+  <text x="58" y="418" font-size="11" fill="#555">post-call / storage</text>
+  <text x="34" y="442" font-size="10" fill="#999">ZDR = zero data retention</text>
+  <text x="34" y="456" font-size="10" fill="#999">synthetic data only</text>
+
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c5221f"/></marker>
+    <marker id="ag" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#137333"/></marker>
+    <marker id="ap" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7b1fa2"/></marker>
+  </defs>
+</svg>

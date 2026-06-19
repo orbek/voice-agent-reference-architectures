@@ -1,0 +1,45 @@
+# Root tooling config for PatientLine.
+# The safety-critical path (data gen, policy engine, FHIR adapter, eval, post-call)
+# uses only the Python standard library. PyYAML is an optional eval convenience with a
+# bundled fallback parser. LiveKit/provider SDKs are needed only to run the live worker.
+
+[project]
+name = "patientline"
+version = "0.1.0"
+description = "HIPAA-aware patient-access voice agent — open-source reference architecture (synthetic data only)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+eval = ["pyyaml>=6.0"]
+dev = ["pytest>=8.0", "ruff>=0.6", "mypy>=1.10", "pyyaml>=6.0"]
+# Live telephony worker only. Pinned loosely; not needed for eval/tests.
+live = [
+  "livekit-agents>=1.6",
+  "pyyaml>=6.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["agent/tests", "tests"]
+pythonpath = ["agent", "."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["data/synthetic"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+# E501: line length handled pragmatically.
+# UP042: keep (str, Enum) rather than StrEnum — behavior-identical, broader familiarity.
+ignore = ["E501", "UP042"]
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = true
+exclude = "data/synthetic"

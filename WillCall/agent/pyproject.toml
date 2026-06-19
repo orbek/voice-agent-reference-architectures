@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "willcall-agent"
+version = "0.1.0"
+description = "PCI-aware event-ticketing voice agent (reference architecture) — offline core"
+readme = "../README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+# The offline core + safety eval need ONLY the standard library (+ PyYAML for the eval).
+dependencies = []
+
+[project.optional-dependencies]
+# Eval harness.
+eval = ["PyYAML>=6.0"]
+# Dev / test.
+dev = ["pytest>=7.4", "PyYAML>=6.0", "ruff>=0.5"]
+# Production real-time worker (LiveKit half-cascade + provider plugins). Not needed
+# for the offline demo or the eval.
+livekit = [
+    "livekit-agents>=1.6",
+    "livekit-plugins-openai>=1.6",
+    "livekit-plugins-deepgram>=1.6",
+    "livekit-plugins-silero>=1.6",
+]
+
+[project.scripts]
+willcall-demo = "willcall.demo:main"
+willcall-worker = "willcall.session:main"
+
+[tool.setuptools]
+packages = ["willcall", "willcall.tools"]
+
+[tool.setuptools.package-data]
+willcall = ["prompts/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", ".."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

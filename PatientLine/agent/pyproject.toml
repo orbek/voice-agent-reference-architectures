@@ -1,0 +1,26 @@
+# PatientLine realtime agent worker package.
+#
+# The deterministic policy engine and tools (the safety-critical core) depend only on
+# the standard library, so the eval and tests run with no install. The LiveKit Agents
+# runtime + BAA-eligible provider plugins are required ONLY to run the live SIP worker
+# (`python -m patientline.session`) and are imported behind guards.
+
+[project]
+name = "patientline-agent"
+version = "0.1.0"
+description = "PatientLine realtime LiveKit worker (half-cascade voice agent)"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+# Fill these with BAA-eligible, in-scope provider plugins for a real (synthetic) run.
+# Versions intentionally loose; this is a reference, not a locked deployment.
+live = [
+  "livekit-agents>=1.6",
+  "livekit-plugins-silero>=1.0",   # VAD / turn detection
+  "pyyaml>=6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["patientline*"]

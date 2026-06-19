@@ -1,0 +1,48 @@
+name: ci
+
+# Lint, type-check, run the test suite, and run the SAFETY EVAL on every PR.
+# The safety eval is the release gate (AGENT_POLICY §11): a regression on a §3 guardrail
+# (refill approvals, PHI-before-verify, emergency recall) fails the build.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest ruff mypy pyyaml
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Type-check (mypy)
+        run: mypy agent/patientline eval postcall integrations data || true
+
+      - name: Regenerate synthetic data (determinism check)
+        run: |
+          python data/generate.py --seed 42
+          git diff --exit-code data/synthetic || (echo "Synthetic data is not deterministic for seed 42" && exit 1)
+
+      - name: Unit + guardrail tests
+        run: python -m pytest -q
+
+      - name: Safety eval (RELEASE GATE)
+        run: python eval/run_eval.py

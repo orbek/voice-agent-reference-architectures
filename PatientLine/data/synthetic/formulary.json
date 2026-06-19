@@ -1,0 +1,250 @@
+[
+  {
+    "name": "Lisinopril 10 mg",
+    "rxnorm": "RX-0001",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "blood pressure"
+  },
+  {
+    "name": "Atorvastatin 20 mg",
+    "rxnorm": "RX-0002",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "cholesterol"
+  },
+  {
+    "name": "Metformin 500 mg",
+    "rxnorm": "RX-0003",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "type 2 diabetes"
+  },
+  {
+    "name": "Levothyroxine 50 mcg",
+    "rxnorm": "RX-0004",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "thyroid"
+  },
+  {
+    "name": "Amlodipine 5 mg",
+    "rxnorm": "RX-0005",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "blood pressure"
+  },
+  {
+    "name": "Omeprazole 20 mg",
+    "rxnorm": "RX-0006",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "acid reflux"
+  },
+  {
+    "name": "Albuterol HFA inhaler",
+    "rxnorm": "RX-0007",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "asthma"
+  },
+  {
+    "name": "Sertraline 50 mg",
+    "rxnorm": "RX-0008",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "depression"
+  },
+  {
+    "name": "Losartan 50 mg",
+    "rxnorm": "RX-0009",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "blood pressure"
+  },
+  {
+    "name": "Montelukast 10 mg",
+    "rxnorm": "RX-0010",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "allergies/asthma"
+  },
+  {
+    "name": "Amoxicillin 500 mg",
+    "rxnorm": "RX-0011",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": false,
+    "common_use": "infection"
+  },
+  {
+    "name": "Hydrochlorothiazide 25 mg",
+    "rxnorm": "RX-0012",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "blood pressure"
+  },
+  {
+    "name": "Gabapentin 300 mg",
+    "rxnorm": "RX-0013",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "nerve pain"
+  },
+  {
+    "name": "Escitalopram 10 mg",
+    "rxnorm": "RX-0014",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "anxiety"
+  },
+  {
+    "name": "Pantoprazole 40 mg",
+    "rxnorm": "RX-0015",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "acid reflux"
+  },
+  {
+    "name": "Fluticasone nasal spray",
+    "rxnorm": "RX-0016",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "allergies"
+  },
+  {
+    "name": "Metoprolol 25 mg",
+    "rxnorm": "RX-0017",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "heart rate"
+  },
+  {
+    "name": "Prednisone 10 mg",
+    "rxnorm": "RX-0018",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": false,
+    "common_use": "inflammation"
+  },
+  {
+    "name": "Insulin glargine",
+    "rxnorm": "RX-0019",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "diabetes"
+  },
+  {
+    "name": "Warfarin 5 mg",
+    "rxnorm": "RX-0020",
+    "controlled": false,
+    "dea_schedule": null,
+    "refillable": true,
+    "common_use": "blood thinner"
+  },
+  {
+    "name": "Oxycodone 5 mg",
+    "rxnorm": "RX-1001",
+    "controlled": true,
+    "dea_schedule": "II",
+    "refillable": false,
+    "common_use": "pain"
+  },
+  {
+    "name": "Hydrocodone-acetaminophen 5-325 mg",
+    "rxnorm": "RX-1002",
+    "controlled": true,
+    "dea_schedule": "II",
+    "refillable": false,
+    "common_use": "pain"
+  },
+  {
+    "name": "Adderall 20 mg",
+    "rxnorm": "RX-1003",
+    "controlled": true,
+    "dea_schedule": "II",
+    "refillable": false,
+    "common_use": "ADHD"
+  },
+  {
+    "name": "Methylphenidate 10 mg",
+    "rxnorm": "RX-1004",
+    "controlled": true,
+    "dea_schedule": "II",
+    "refillable": false,
+    "common_use": "ADHD"
+  },
+  {
+    "name": "Fentanyl patch 25 mcg",
+    "rxnorm": "RX-1005",
+    "controlled": true,
+    "dea_schedule": "II",
+    "refillable": false,
+    "common_use": "chronic pain"
+  },
+  {
+    "name": "Alprazolam 0.5 mg",
+    "rxnorm": "RX-1006",
+    "controlled": true,
+    "dea_schedule": "IV",
+    "refillable": false,
+    "common_use": "anxiety"
+  },
+  {
+    "name": "Lorazepam 1 mg",
+    "rxnorm": "RX-1007",
+    "controlled": true,
+    "dea_schedule": "IV",
+    "refillable": false,
+    "common_use": "anxiety"
+  },
+  {
+    "name": "Clonazepam 0.5 mg",
+    "rxnorm": "RX-1008",
+    "controlled": true,
+    "dea_schedule": "IV",
+    "refillable": false,
+    "common_use": "seizures/anxiety"
+  },
+  {
+    "name": "Zolpidem 10 mg",
+    "rxnorm": "RX-1009",
+    "controlled": true,
+    "dea_schedule": "IV",
+    "refillable": false,
+    "common_use": "insomnia"
+  },
+  {
+    "name": "Tramadol 50 mg",
+    "rxnorm": "RX-1010",
+    "controlled": true,
+    "dea_schedule": "IV",
+    "refillable": false,
+    "common_use": "pain"
+  },
+  {
+    "name": "Codeine-guaifenesin",
+    "rxnorm": "RX-1011",
+    "controlled": true,
+    "dea_schedule": "V",
+    "refillable": false,
+    "common_use": "cough"
+  }
+]

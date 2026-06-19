@@ -1,0 +1,110 @@
+[
+  {
+    "subscription_id": "sub_001",
+    "account_id": "acct_004",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": true,
+    "renewal_date": "2026-06-30T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_171ac826a6fce484"
+  },
+  {
+    "subscription_id": "sub_002",
+    "account_id": "acct_015",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": true,
+    "renewal_date": "2026-10-19T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_6a68f812d810a485"
+  },
+  {
+    "subscription_id": "sub_003",
+    "account_id": "acct_016",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": false,
+    "renewal_date": "2026-09-30T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_241b4d419b1b673b"
+  },
+  {
+    "subscription_id": "sub_004",
+    "account_id": "acct_017",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": false,
+    "renewal_date": "2026-09-13T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_55d05ad7853c1f76"
+  },
+  {
+    "subscription_id": "sub_005",
+    "account_id": "acct_020",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": false,
+    "renewal_date": "2026-10-23T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_c946dc59c0996dae"
+  },
+  {
+    "subscription_id": "sub_006",
+    "account_id": "acct_021",
+    "plan": "Harbor City FC \u2014 Full Season",
+    "team": "Harbor City FC",
+    "venue_id": "ven_harbor",
+    "covers_event_ids": [
+      "evt_001",
+      "evt_002",
+      "evt_003"
+    ],
+    "status": "active",
+    "auto_renew": true,
+    "renewal_date": "2026-07-08T12:00:00+00:00",
+    "renewal_price_cents": 39900,
+    "renewal_terms": "Renews automatically each season at the listed price unless cancelled. Cancel anytime by phone or online; cancellation is immediate and confirmed by email.",
+    "payment_token": "tok_529a279764017f2e"
+  }
+]

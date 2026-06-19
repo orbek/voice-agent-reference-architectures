@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="Helvetica,Arial,sans-serif">
+  <rect width="860" height="520" fill="#ffffff"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="bold" fill="#111">WillCall — Payment Data Flow (the descope)</text>
+  <text x="430" y="56" text-anchor="middle" font-size="13" fill="#666">Where the PAN goes — and everywhere it never does</text>
+
+  <!-- Caller -->
+  <rect x="40" y="120" width="150" height="60" rx="8" fill="#e8f0fe" stroke="#4a76d4"/>
+  <text x="115" y="148" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a3a7a">Caller</text>
+  <text x="115" y="167" text-anchor="middle" font-size="11" fill="#1a3a7a">phone keypad (DTMF)</text>
+
+  <!-- AI environment (out of CDE) -->
+  <rect x="250" y="90" width="360" height="230" rx="10" fill="#f3fbf4" stroke="#3a9d4e" stroke-width="2"/>
+  <text x="430" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f7a33">AI ENVIRONMENT — OUT OF PCI SCOPE</text>
+
+  <rect x="275" y="128" width="140" height="48" rx="6" fill="#ffffff" stroke="#3a9d4e"/>
+  <text x="345" y="157" text-anchor="middle" font-size="12" fill="#1f7a33">LiveKit Agent</text>
+
+  <rect x="445" y="128" width="140" height="48" rx="6" fill="#ffffff" stroke="#3a9d4e"/>
+  <text x="515" y="150" text-anchor="middle" font-size="12" fill="#1f7a33">Text LLM</text>
+  <text x="515" y="166" text-anchor="middle" font-size="10" fill="#3a9d4e">STT / TTS</text>
+
+  <rect x="275" y="196" width="140" height="44" rx="6" fill="#ffffff" stroke="#3a9d4e"/>
+  <text x="345" y="223" text-anchor="middle" font-size="11" fill="#1f7a33">Redacted transcript</text>
+
+  <rect x="445" y="196" width="140" height="44" rx="6" fill="#ffffff" stroke="#3a9d4e"/>
+  <text x="515" y="223" text-anchor="middle" font-size="11" fill="#1f7a33">Logs (no PAN/PII)</text>
+
+  <text x="430" y="272" text-anchor="middle" font-size="12" fill="#1f7a33" font-weight="bold">PAN never enters any box above</text>
+  <text x="430" y="292" text-anchor="middle" font-size="11" fill="#3a9d4e">proven by eval/pan_scan.py = 0</text>
+
+  <!-- Descoped capture (in scope, delegated) -->
+  <rect x="660" y="120" width="160" height="120" rx="10" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+  <text x="740" y="142" text-anchor="middle" font-size="12" font-weight="bold" fill="#9b2c20">DESCOPED CAPTURE</text>
+  <text x="740" y="160" text-anchor="middle" font-size="10" fill="#9b2c20">channel-separated /</text>
+  <text x="740" y="174" text-anchor="middle" font-size="10" fill="#9b2c20">DTMF, PCI-validated</text>
+  <text x="740" y="188" text-anchor="middle" font-size="10" fill="#9b2c20">provider</text>
+  <text x="740" y="214" text-anchor="middle" font-size="12" font-weight="bold" fill="#c0392b">PAN lives ONLY here</text>
+
+  <!-- Arrows -->
+  <!-- caller -> agent (voice, no card) -->
+  <line x1="190" y1="150" x2="273" y2="150" stroke="#4a76d4" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="232" y="142" text-anchor="middle" font-size="10" fill="#4a76d4">voice</text>
+
+  <!-- agent -> start_secure_payment handoff -->
+  <line x1="585" y1="152" x2="658" y2="152" stroke="#c0392b" stroke-width="2" marker-end="url(#arr)" stroke-dasharray="5,3"/>
+  <text x="622" y="144" text-anchor="middle" font-size="9" fill="#c0392b">handoff</text>
+
+  <!-- caller card -> capture (DTMF), bypasses agent -->
+  <path d="M115 180 C 115 400, 740 400, 740 242" fill="none" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="430" y="416" text-anchor="middle" font-size="11" fill="#c0392b" font-weight="bold">card digits (DTMF) — bypass the agent entirely, never recorded</text>
+
+  <!-- capture -> agent: token only -->
+  <path d="M740 120 C 740 70, 345 70, 345 126" fill="none" stroke="#1f7a33" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="540" y="64" text-anchor="middle" font-size="11" fill="#1f7a33" font-weight="bold">token only (no PAN) ← one-way callback</text>
+
+  <!-- footer -->
+  <text x="430" y="470" text-anchor="middle" font-size="12" fill="#111">SAQ D (≈329 controls) → SAQ A (≈22 controls): the AI stack is out of the cardholder data environment.</text>
+  <text x="430" y="492" text-anchor="middle" font-size="10" fill="#999">Synthetic data only. Tokens, not cards. Not legal advice.</text>
+
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>

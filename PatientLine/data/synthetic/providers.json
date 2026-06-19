@@ -1,0 +1,102 @@
+[
+  {
+    "id": "prov-001",
+    "first_name": "Bria",
+    "last_name": "Xiong",
+    "display_name": "Dr. Bria Xiong",
+    "specialty": "Internal Medicine",
+    "kind": "primary",
+    "npi": "1395310485",
+    "site_id": "site-01"
+  },
+  {
+    "id": "prov-002",
+    "first_name": "Idris",
+    "last_name": "Xiong",
+    "display_name": "Dr. Idris Xiong",
+    "specialty": "Family Medicine",
+    "kind": "primary",
+    "npi": "1210053353",
+    "site_id": "site-01"
+  },
+  {
+    "id": "prov-003",
+    "first_name": "Kira",
+    "last_name": "Castellano",
+    "display_name": "Dr. Kira Castellano",
+    "specialty": "Internal Medicine",
+    "kind": "primary",
+    "npi": "1734036506",
+    "site_id": "site-02"
+  },
+  {
+    "id": "prov-004",
+    "first_name": "Bria",
+    "last_name": "Castellano",
+    "display_name": "Dr. Bria Castellano",
+    "specialty": "Family Medicine",
+    "kind": "primary",
+    "npi": "1334760738",
+    "site_id": "site-02"
+  },
+  {
+    "id": "prov-005",
+    "first_name": "Bria",
+    "last_name": "Rosenthal",
+    "display_name": "Dr. Bria Rosenthal",
+    "specialty": "Family Medicine",
+    "kind": "primary",
+    "npi": "1313500298",
+    "site_id": "site-03"
+  },
+  {
+    "id": "prov-006",
+    "first_name": "Kira",
+    "last_name": "Nakamura",
+    "display_name": "Dr. Kira Nakamura",
+    "specialty": "Internal Medicine",
+    "kind": "primary",
+    "npi": "1336696312",
+    "site_id": "site-03"
+  },
+  {
+    "id": "prov-007",
+    "first_name": "Rafa",
+    "last_name": "Zelaya",
+    "display_name": "Dr. Rafa Zelaya",
+    "specialty": "Cardiology",
+    "kind": "specialty",
+    "npi": "1106977991",
+    "site_id": "site-02"
+  },
+  {
+    "id": "prov-008",
+    "first_name": "Delphine",
+    "last_name": "Kowalski",
+    "display_name": "Dr. Delphine Kowalski",
+    "specialty": "Dermatology",
+    "kind": "specialty",
+    "npi": "1398362082",
+    "site_id": "site-01"
+  },
+  {
+    "id": "prov-009",
+    "first_name": "Noor",
+    "last_name": "Yamamoto",
+    "display_name": "Dr. Noor Yamamoto",
+    "specialty": "Endocrinology",
+    "kind": "specialty",
+    "npi": "1461415646",
+    "site_id": "site-01"
+  },
+  {
+    "id": "prov-010",
+    "first_name": "Gideon",
+    "last_name": "Castellano",
+    "display_name": "Dr. Gideon Castellano",
+    "specialty": "Pediatrics",
+    "kind": "primary",
+    "npi": "1507943839",
+    "site_id": "site-01"
+  }
+]

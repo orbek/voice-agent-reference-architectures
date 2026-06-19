@@ -1,0 +1,31 @@
+{
+  "sports_no_refund": {
+    "name": "Sports \u2014 All Sales Final",
+    "refundable": false,
+    "exchangeable": true,
+    "exchange_window_hours": 24,
+    "summary": "All sales are final. Exchanges to another home match are allowed up to 24 hours before kickoff, subject to availability and any price difference."
+  },
+  "concert_exchange_only": {
+    "name": "Concert \u2014 Exchange Only",
+    "refundable": false,
+    "exchangeable": true,
+    "exchange_window_hours": 72,
+    "summary": "No refunds. Exchanges to another date of the same tour allowed up to 72 hours before showtime."
+  },
+  "flex_14day": {
+    "name": "Flexible \u2014 14 Day",
+    "refundable": true,
+    "exchangeable": true,
+    "exchange_window_hours": 48,
+    "refund_window_hours": 336,
+    "summary": "Full refund up to 14 days before the event. Exchanges up to 48 hours before."
+  },
+  "no_refund_exchange_48h": {
+    "name": "No Refund \u2014 Exchange 48h",
+    "refundable": false,
+    "exchangeable": true,
+    "exchange_window_hours": 48,
+    "summary": "No refunds. Exchanges allowed up to 48 hours before the event."
+  }
+}

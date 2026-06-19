@@ -1,0 +1,154 @@
+[
+  {
+    "id": "ven_harbor",
+    "name": "Harbor City Arena",
+    "address": "100 Seaside Blvd, Harbor City, CA 90210",
+    "resident_team": "Harbor City FC",
+    "parking": "On-site garage $25 (prepay online to save $5). Accessible parking on Level 1 near the West elevators.",
+    "hours": "Box office opens 3 hours before each event and closes 30 minutes after kickoff.",
+    "bag_policy": "Clear bags up to 12x6x12 inches only. No backpacks. Medical and diaper bags permitted after inspection.",
+    "accessible_seating": "Wheelchair and companion seating in sections 101, 110, and 120. Assistive listening devices available free at Guest Services. Elevators serve all levels.",
+    "directions": "From I-5 take exit 23 (Seaside Blvd) and follow signs to West Lot. Rideshare drop-off at Gate C.",
+    "transit": "Blue Line to Harbor Station, 5-minute walk to Gate A.",
+    "seat_map": {
+      "sections": [
+        {
+          "section_id": "101",
+          "name": "Lower West",
+          "tier": "premium",
+          "rows": 10,
+          "seats_per_row": 18,
+          "capacity": 180
+        },
+        {
+          "section_id": "110",
+          "name": "Lower East",
+          "tier": "premium",
+          "rows": 10,
+          "seats_per_row": 18,
+          "capacity": 180
+        },
+        {
+          "section_id": "120",
+          "name": "Midfield",
+          "tier": "vip",
+          "rows": 6,
+          "seats_per_row": 14,
+          "capacity": 84
+        },
+        {
+          "section_id": "220",
+          "name": "Upper Bowl",
+          "tier": "standard",
+          "rows": 16,
+          "seats_per_row": 22,
+          "capacity": 352
+        }
+      ]
+    }
+  },
+  {
+    "id": "ven_grandstand",
+    "name": "Grandstand Pavilion",
+    "address": "44 Festival Way, Rivertown, CA 94016",
+    "resident_team": null,
+    "parking": "No on-site parking. Public lots on Festival Way and 2nd Street. Accessible drop-off at the North entrance.",
+    "hours": "Doors open 90 minutes before showtime.",
+    "bag_policy": "Small bags and purses permitted after inspection. No outside food or beverage.",
+    "accessible_seating": "Accessible platforms at the rear of the orchestra and balcony levels. Service animals welcome. Captioning available on request.",
+    "directions": "Downtown Rivertown, two blocks from the river walk. Enter via the North or South lobby.",
+    "transit": "Green Line to Festival, exit toward River Walk.",
+    "seat_map": {
+      "sections": [
+        {
+          "section_id": "ORCH",
+          "name": "Orchestra",
+          "tier": "premium",
+          "rows": 12,
+          "seats_per_row": 20,
+          "capacity": 240
+        },
+        {
+          "section_id": "MEZZ",
+          "name": "Mezzanine",
+          "tier": "standard",
+          "rows": 10,
+          "seats_per_row": 18,
+          "capacity": 180
+        },
+        {
+          "section_id": "BALC",
+          "name": "Balcony",
+          "tier": "value",
+          "rows": 8,
+          "seats_per_row": 16,
+          "capacity": 128
+        }
+      ]
+    }
+  },
+  {
+    "id": "ven_amphitheater",
+    "name": "Lakeside Amphitheater",
+    "address": "7 Lakeshore Dr, Lakeside, CA 92040",
+    "resident_team": null,
+    "parking": "General lot $20, premium lot $40. Accessible parking in the premium lot with shuttle service to the gate.",
+    "hours": "Gates open 2 hours before the show. Lawn seating is general admission.",
+    "bag_policy": "One small bag per guest. Sealed water bottles permitted. No umbrellas.",
+    "accessible_seating": "Accessible seating in the reserved pavilion and a dedicated accessible lawn area. Golf-cart assistance from parking on request.",
+    "directions": "Off Route 9 at Lakeshore Dr. Follow event parking signs to the lakeside gates.",
+    "transit": "Seasonal event shuttle from Lakeside Transit Center.",
+    "seat_map": {
+      "sections": [
+        {
+          "section_id": "PAV",
+          "name": "Reserved Pavilion",
+          "tier": "premium",
+          "rows": 14,
+          "seats_per_row": 24,
+          "capacity": 336
+        },
+        {
+          "section_id": "LAWN",
+          "name": "Lawn (GA)",
+          "tier": "value",
+          "rows": 1,
+          "seats_per_row": 500,
+          "capacity": 500
+        }
+      ]
+    }
+  },
+  {
+    "id": "ven_civic",
+    "name": "Civic Center Theater",
+    "address": "200 Main St, Capital City, CA 95814",
+    "resident_team": null,
+    "parking": "Adjacent city garage $18 flat after 5pm. Accessible spaces on the ground floor with skybridge access.",
+    "hours": "Lobby opens 1 hour before curtain. Late seating at the discretion of house management.",
+    "bag_policy": "No bags larger than 8x10 inches. Coat check available.",
+    "accessible_seating": "Accessible seating on the orchestra level; companion seats adjacent. Infrared assistive listening and large-print programs available.",
+    "directions": "Downtown Capital City on Main between 2nd and 3rd. Patron entrance under the marquee.",
+    "transit": "Light rail to Capital Station, one block north.",
+    "seat_map": {
+      "sections": [
+        {
+          "section_id": "ORCH",
+          "name": "Orchestra",
+          "tier": "premium",
+          "rows": 14,
+          "seats_per_row": 22,
+          "capacity": 308
+        },
+        {
+          "section_id": "MEZZ",
+          "name": "Mezzanine",
+          "tier": "standard",
+          "rows": 10,
+          "seats_per_row": 18,
+          "capacity": 180
+        }
+      ]
+    }
+  }
+]

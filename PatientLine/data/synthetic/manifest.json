@@ -1,0 +1,14 @@
+{
+  "practice_name": "Lakeshore Medical Group",
+  "seed": 42,
+  "generated_for": "synthetic reference data — NO REAL PHI",
+  "counts": {
+    "sites": 3,
+    "providers": 10,
+    "patients": 60,
+    "formulary": 31,
+    "controlled_medications": 11,
+    "schedule_slots": 1500,
+    "free_slots": 980
+  }
+}

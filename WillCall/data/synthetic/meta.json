@@ -1,0 +1,12 @@
+{
+  "operator": "Apex Live",
+  "seed": 42,
+  "generated_for": "synthetic reference data \u2014 no real cardholder data",
+  "counts": {
+    "venues": 4,
+    "events": 8,
+    "accounts": 24,
+    "subscriptions": 6,
+    "orders": 43
+  }
+}
